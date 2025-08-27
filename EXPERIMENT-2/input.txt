@@ -1,0 +1,1 @@
+sample input text file which will  copied to output.txt
